@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-07",
+  "csv_file": "unpaid_user_llm_bot_responses_2026-08-31T12_59_04.878525184+05_30.csv",
+  "total_exchanges": 3645,
+  "no_answer_count": 116,
+  "no_answer_pct": 3.18,
+  "answered_pool": 3441,
+  "sample_size": 1000,
+  "unsat_count": 0,
+  "wrong_rate_pct": 0.0,
+  "moe_pct": 0.0,
+  "top10_topics": [
+    {
+      "topic": "other",
+      "count": 1000,
+      "pct": 100.0
+    }
+  ]
+}
